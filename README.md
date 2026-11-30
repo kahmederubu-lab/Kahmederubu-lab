@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Ahmed 👋
 
-<!--
-**kahmederubu-lab/Kahmederubu-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm learning GitHub and Web Development, building in public from Lagos, Nigeria.
 
-Here are some ideas to get you started:
+### 🚀 What I'm learning
+- Git & GitHub - Branches, Pull Requests, Merge Conflicts
+- HTML & CSS
+- JavaScript (next)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 My Projects
+- [My First Repo](https://github.com/Kahmederubu-lab/my-first-repo) - My first commit, branch and merge conflict
+- [My Portfolio Website](https://Kahmederubu-lab.github.io) - Live site built with GitHub Pages
+
+### 📈 My GitHub Journey
+- ✅ Day 1-2: Setup + First Repo
+- ✅ Day 3: Fixed my first Merge Conflict
+- ✅ Day 4: Created & Merged my first Pull Request
+- ✅ Day 5: Built a Live Portfolio Website
+- 🔥 Day 6: Building my Profile
+
+### 📫 Find Me
+- Portfolio: https://Kahmederubu-lab.github.io
+- GitHub: https://github.com/Kahmederubu-lab
