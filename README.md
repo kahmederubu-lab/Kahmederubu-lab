@@ -1,6 +1,6 @@
 # Hi, I'm Ahmed 👋
 
-I'm learning GitHub and Web Development, building in public from Lagos, Nigeria.
+I'm learning GitHub and Cloud Computing, Networking,building in public from Lagos, Nigeria.
 
 ### 🚀 What I'm learning
 - Git & GitHub - Branches, Pull Requests, Merge Conflicts
